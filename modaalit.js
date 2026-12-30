@@ -12,10 +12,6 @@ const thesisModal = document.getElementById("thesis-modal");
 const closeThesisBtn = document.querySelector(".close-thesis-modal");
 const thesisModalBody = document.getElementById("thesis-modal-body");
 
-const videoBtn = document.getElementById('play-video-btn');
-const videoModal = document.getElementById('video-container');
-const closeBtn = document.querySelector('.close-video');
-const videoElement = document.getElementById('esittelyvideo');
 /* ==========================================
    FUNKTIO POWERSHELL.HTML MODAALI
    ========================================== */
@@ -103,31 +99,3 @@ closeThesisBtn.onclick = function() {
     thesisModal.style.display = "none";
     document.body.style.overflow = "auto";
 }
-/* ==========================================
-   FUNKTIO ESITTELYVIDEO MODAALI
-   ========================================== */
-videoBtn.addEventListener('click', (e) => {
-    e.preventDefault();
-    videoModal.style.display = 'flex';
-    videoElement.play(); // Video alkaa heti kun modal aukeaa
-});
-
-closeBtn.addEventListener('click', () => {
-    videoModal.style.display = 'none';
-    videoElement.pause(); // Video pysähtyy kun se suljetaan
-});
-
-// Sulje video klikkaamalla videon ulkopuolelle
-window.addEventListener('click', (e) => {
-    if (e.target == videoModal) {
-        videoModal.style.display = 'none';
-        videoElement.pause();
-    }
-});
-//FUNKTIO VIDEOON ETTEI SE OLE TÄYSILLÄ AUTOMAATTISESTI KUN KLIKKAA AUKI
-window.addEventListener('DOMContentLoaded', (event) => {
-    const video = document.querySelector('video');
-    if (video) {
-        video.volume = 0.2; // Asettaa oletusäänenvoimakkuuden 20 prosenttiin
-    }
-});

@@ -194,7 +194,7 @@
         width: 100%;
         text-align: center;
     }
-/* MOBIILITIOPTIMOINNIT PROFIILIKUVALLE JA VIDEOLLE */
+/* MOBIILIOPTIMOINTI PROFIILIKUVALLE */
     .profile-pic {
         width: 300px !important;  /* Hieman pienempi kuin desktopilla */
         height: 300px !important;
@@ -202,34 +202,6 @@
         
     }
     
-    .video-content {
-        /* Pakotetaan video pienemmäksi puhelimella */
-        width: 100% !important;   /* Jättää selkeät raot sivuille */
-        max-width: 500px !important; /* Estää videota venymästä liian korkeaksi */
-        max-height: 60vh !important;
-        border-radius: 12px;
-        box-shadow: 0 10px 30px rgba(0,0,0,0.8);
-        overflow: visible;
-    }
-    #esittelyvideo {
-        width: 100% !important;
-        height: auto !important;
-        max-height: 60vh !important; /* Varmistetaan että itse videokin tottelee */
-        border-radius: 10px;
-        display: block;
-    }
-
-    .video-modal {
-        display: none; /* JS vaihtaa tämän flexiksi */
-        position: fixed;
-        padding: 20px;
-        box-sizing: border-box;
-    }
-    .close-video {
-        top: -35px; /* Nostetaan nappi videon yläpuolelle mobiilissa */
-        right: 0;
-        font-size: 30px;
-    }
     .radar-container {
         width: 80px;
         height: 80px;
